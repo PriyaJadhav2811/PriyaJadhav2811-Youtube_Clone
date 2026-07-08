@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import style from "../CSS/MainBox.module.css";
+import style from "../css/MainBox.module.css";
 
 const MainBox = ({toggle}) => {
 

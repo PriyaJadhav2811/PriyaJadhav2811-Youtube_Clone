@@ -1,4 +1,4 @@
-import style from "../CSS/Navbar.module.css";
+import style from "../css/Navbar.module.css";
 
 import {
   Menu,

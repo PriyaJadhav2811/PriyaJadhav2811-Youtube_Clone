@@ -1,4 +1,4 @@
-import style from "../CSS/Sidebar.module.css";
+import style from "../css/Sidebar.module.css";
 
 import { MdHomeFilled } from "react-icons/md";
 import { SiYoutubeshorts } from "react-icons/si";
