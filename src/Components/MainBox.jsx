@@ -1,0 +1,57 @@
+import React, { useEffect, useState } from 'react'
+import style from "../CSS/MainBox.module.css";
+
+const MainBox = ({toggle}) => {
+
+let [state,setState]=useState([]);
+
+ async function apiData(){
+  const params={
+    part:"snippet",
+    chart:"mostPopular",
+    maxResults:9,
+    regionCode:"IN",
+    key:import.meta.env.VITE_YOUTUBE_API_KEY
+  }
+
+  let fetchData = fetch(`https://www.googleapis.com/youtube/v3/videos?${new URLSearchParams(params)}`)
+
+  let res = await fetchData;
+  let data = await res.json();
+
+  setState(data.items);
+ }
+
+  useEffect(() => {
+    apiData();
+  }, []);
+
+return (
+  <main className={toggle ? style.mainOpen : style.mainClose}>
+    {
+      state?.map((data) => {
+        return(
+          <article key={data.id} className={style.article}>
+            <div>
+              <img
+                src={data.snippet.thumbnails.standard?.url || data.snippet.thumbnails.high.url}
+                alt={data.snippet.title}
+              />
+            </div>
+
+            <div>
+              <h2>{data.snippet.title}</h2>
+            </div>
+
+            <div>
+              <h3>{data.snippet.channelTitle}</h3>
+            </div>
+          </article>
+        )
+      })
+    }
+   </main>
+  );
+}
+
+export default MainBox;

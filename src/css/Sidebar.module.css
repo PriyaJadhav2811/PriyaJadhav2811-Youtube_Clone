@@ -1,0 +1,73 @@
+.sidebarClose{
+    width:90px;
+    height:calc(100vh - 70px);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding-top:20px;
+
+    position:fixed;
+    top:70px;
+    left:0;
+
+    background:white;
+}
+
+.sidebarOpen{
+    width:220px;
+    height:calc(100vh - 70px);
+
+    display:flex;
+    flex-direction:column;
+
+    overflow-y:auto;
+
+    padding-top:20px;
+
+    position:fixed;
+    top:70px;
+    left:0;
+
+    background:white;
+}
+
+.item{
+    display:flex;
+    align-items:center;
+
+    gap:25px;
+
+    padding:12px 18px;
+
+    cursor:pointer;
+    border-radius:10px;
+    margin:0 10px;
+}
+
+.icon{
+    font-size:28px;
+    min-width:28px;
+}
+
+.item:hover{
+    background:#f2f2f2;
+}
+
+.sidebarClose .item{
+    flex-direction:column;
+    gap:8px;
+    padding:15px 0;
+}
+
+.sidebarClose .item span{
+    display:block;
+    font-size:11px;
+    text-align:center;
+}
+
+.sidebarOpen .item span{
+    display:block;
+    font-size:15px;
+}

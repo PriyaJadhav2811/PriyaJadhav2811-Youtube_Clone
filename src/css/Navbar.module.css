@@ -1,0 +1,141 @@
+
+.navbar{
+    height:70px;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    border-bottom:1px solid lightgray;
+    background:white;
+
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    box-sizing:border-box;
+
+   
+}
+
+
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.menu{
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:120px;
+}
+
+
+
+.middle{
+    display:flex;
+    align-items:center;
+}
+
+.searchBox{
+    display:flex;
+    align-items:center;
+}
+
+.search{
+    width:450px;
+    height:40px;
+    border:1px solid gray;
+    border-radius:25px 0 0 25px;
+    padding-left:15px;
+    outline:none;
+    font-size:16px;
+}
+
+.searchBtn{
+    width:60px;
+    height:40px;
+    border:1px solid gray;
+    border-left:none;
+    border-radius:0 25px 25px 0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    background:#f8f8f8;
+}
+.searchBtn:hover{
+  background:#e5e5e5
+}
+
+.mic{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    margin-left:10px;
+}
+.mic:hover{
+  background:#e5e5e5
+
+}
+
+
+
+.right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.notification,
+.profile{
+    width:40px;
+    height:40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.notification:hover,
+.profile:hover{
+    background:#f2f2f2;
+}
+
+.create{
+    height:38px;
+    padding:0 16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    background:#f2f2f2;
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:14px;
+    font-weight:600;
+}
+
+.create:hover{
+    background:#e5e5e5;
+}
+
+.create span{
+    font-family:Arial, Helvetica, sans-serif;
+}
